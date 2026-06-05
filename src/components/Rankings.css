@@ -1,0 +1,229 @@
+.rankings {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.meta-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(244,242,238,0.5);
+  padding: 10px 16px;
+  background: rgba(244,242,238,0.03);
+  border: 1px solid rgba(244,242,238,0.08);
+  border-radius: 10px;
+}
+
+.meta-banner.done {
+  color: #80e080;
+  border-color: rgba(80,200,80,0.2);
+}
+
+.meta-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #D4AF37;
+  animation: pulse 1s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.rankings-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.rankings-search {
+  background: rgba(244,242,238,0.05);
+  border: 1px solid rgba(244,242,238,0.1);
+  border-radius: 10px;
+  padding: 10px 16px;
+  color: #F4F2EE;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  min-width: 200px;
+  transition: border-color 0.2s;
+}
+
+.rankings-search:focus {
+  border-color: rgba(212,175,55,0.4);
+}
+
+.rankings-search::placeholder {
+  color: rgba(244,242,238,0.2);
+}
+
+.rankings-filters select {
+  background: rgba(244,242,238,0.05);
+  border: 1px solid rgba(244,242,238,0.1);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #F4F2EE;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.rankings-filters select:focus {
+  border-color: rgba(212,175,55,0.4);
+}
+
+.rankings-filters select:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.rankings-clear {
+  background: none;
+  border: 1px solid rgba(244,242,238,0.1);
+  color: rgba(244,242,238,0.4);
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+
+.rankings-clear:hover {
+  border-color: rgba(244,242,238,0.3);
+  color: rgba(244,242,238,0.7);
+}
+
+.rankings-count {
+  font-size: 13px;
+  color: rgba(244,242,238,0.3);
+}
+
+.rankings-table {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rankings-thead {
+  display: grid;
+  grid-template-columns: 60px 1fr 80px 80px 100px;
+  padding: 8px 16px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(244,242,238,0.25);
+}
+
+.rankings-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 80px 80px 100px;
+  padding: 12px 16px;
+  background: rgba(244,242,238,0.02);
+  border-radius: 10px;
+  align-items: center;
+  transition: background 0.15s;
+  gap: 8px;
+}
+
+.rankings-row:hover {
+  background: rgba(244,242,238,0.05);
+}
+
+.rank-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  color: rgba(244,242,238,0.3);
+}
+
+.rank-num.gold { color: #D4AF37; }
+.rank-num.silver { color: rgba(244,242,238,0.6); }
+
+.rank-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rank-title a {
+  color: #F4F2EE;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.rank-title a:hover { color: #D4AF37; }
+
+.rank-meta {
+  font-size: 11px;
+  color: rgba(244,242,238,0.3);
+}
+
+.rank-year {
+  font-size: 13px;
+  color: rgba(244,242,238,0.4);
+}
+
+.rank-rating {
+  font-size: 13px;
+  color: rgba(244,242,238,0.5);
+}
+
+.rank-actions button {
+  background: none;
+  border: 1px solid rgba(244,242,238,0.1);
+  color: rgba(244,242,238,0.4);
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.rank-actions button:hover {
+  border-color: rgba(212,175,55,0.4);
+  color: #D4AF37;
+}
+
+.rankings-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 0;
+  font-size: 13px;
+  color: rgba(244,242,238,0.4);
+}
+
+.rankings-pagination button {
+  background: none;
+  border: 1px solid rgba(244,242,238,0.1);
+  color: rgba(244,242,238,0.5);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.rankings-pagination button:hover:not(:disabled) {
+  border-color: rgba(244,242,238,0.3);
+  color: #F4F2EE;
+}
+
+.rankings-pagination button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
